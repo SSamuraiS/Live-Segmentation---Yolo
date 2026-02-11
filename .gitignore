@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# C++ / Visual Studio
+.vs/
+out/
+build/
+x64/
+Debug/
+Release/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.log
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Virtual Environment
+venv/
+env/
